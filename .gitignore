@@ -1,0 +1,22 @@
+# Compiled class files
+*.class
+
+# Logs
+server_log.txt
+
+# Received files
+archivo_recibido
+test_*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+*.jar
+*.war
